@@ -1,7 +1,12 @@
-import java.util.List;
+ import java.util.List;
 
 public class HeapSort {
 
+    /**
+     * Sorts a list of strings using HeapSort.
+     * @param arr the list of strings to sort
+     * @param order 0 for ascending, otherwise descending
+     */
     public static void heapSort(List<String> arr, int order) {
         int n = arr.size();
 
@@ -15,6 +20,9 @@ public class HeapSort {
         }
     }
 
+    /**
+     * Maintains heap property for subtree rooted at index i.
+     */
     private static void heapify(List<String> arr, int n, int i, int order) {
         int extreme = i;
         int left = 2 * i + 1;
@@ -42,6 +50,9 @@ public class HeapSort {
         }
     }
 
+    /**
+     * Swaps two elements in the list.
+     */
     private static void swap(List<String> arr, int i, int j) {
         String temp = arr.get(i);
         arr.set(i, arr.get(j));
